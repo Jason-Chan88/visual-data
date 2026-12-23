@@ -14,6 +14,12 @@ uv sync
 
 This installs the exact package versions listed in `uv.lock`, and Python too if you need it.
 
+Install [gitleaks](https://github.com/gitleaks/gitleaks), then turn on the check that blocks commits containing keys:
+
+```
+uv run pre-commit install
+```
+
 ## Checks
 
 Run the tests:
